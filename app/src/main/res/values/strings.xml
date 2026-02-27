@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Spent</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Expense -->
+    <string name="add_expense">Add Expense</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="delete_expense">Delete Expense</string>
+    <string name="expense_title">Title</string>
+    <string name="expense_amount">Amount</string>
+    <string name="expense_category">Category</string>
+    <string name="expense_date">Date</string>
+    <string name="expense_notes">Notes (optional)</string>
+    <string name="expense_recurring">Recurring</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    
+    <!-- Categories -->
+    <string name="category_food">Food &amp; Dining</string>
+    <string name="category_transport">Transportation</string>
+    <string name="category_entertainment">Entertainment</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_healthcare">Healthcare</string>
+    <string name="category_education">Education</string>
+    <string name="category_housing">Housing</string>
+    <string name="category_utilities">Utilities</string>
+    <string name="category_travel">Travel</string>
+    <string name="category_other">Other</string>
+    
+    <!-- Budget -->
+    <string name="budget">Budget</string>
+    <string name="set_budget">Set Budget</string>
+    <string name="weekly_budget">Weekly Budget</string>
+    <string name="monthly_budget">Monthly Budget</string>
+    <string name="budget_remaining">Remaining</string>
+    <string name="budget_exceeded">Budget Exceeded!</string>
+    
+    <!-- Analytics -->
+    <string name="spending_by_category">Spending by Category</string>
+    <string name="spending_trend">Spending Trend</string>
+    <string name="this_week">This Week</string>
+    <string name="this_month">This Month</string>
+    <string name="total_spent">Total Spent</string>
+    
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="theme">Theme</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="categories">Categories</string>
+    <string name="notifications">Notifications</string>
+    <string name="backup">Backup &amp; Restore</string>
+    <string name="backup_to_drive">Backup to Google Drive</string>
+    <string name="restore_from_drive">Restore from Google Drive</string>
+    <string name="last_backup">Last backup</string>
+    <string name="never">Never</string>
+    <string name="currency">Currency</string>
+    
+    <!-- Theme Selection -->
+    <string name="choose_theme">Choose Your Theme</string>
+    <string name="theme_ocean">Ocean Breeze</string>
+    <string name="theme_forest">Forest Green</string>
+    <string name="theme_sunset">Sunset Warmth</string>
+    <string name="theme_lavender">Lavender Dreams</string>
+    
+    <!-- Search -->
+    <string name="search">Search expenses</string>
+    <string name="filter">Filter</string>
+    <string name="no_results">No expenses found</string>
+    
+    <!-- Recurring -->
+    <string name="recurring_daily">Daily</string>
+    <string name="recurring_weekly">Weekly</string>
+    <string name="recurring_monthly">Monthly</string>
+    <string name="recurring_yearly">Yearly</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_name">Expense Reminders</string>
+    <string name="notification_channel_description">Reminders for recurring expenses and budget alerts</string>
+    <string name="budget_alert_title">Budget Alert</string>
+    <string name="budget_alert_message">You have exceeded your %1$s budget!</string>
+    <string name="recurring_reminder_title">Recurring Expense Due</string>
+    <string name="recurring_reminder_message">%1$s - ₹%2$.2f is due today</string>
+    
+    <!-- Misc -->
+    <string name="welcome">Welcome!</string>
+    <string name="get_started">Get Started</string>
+    <string name="continue_text">Continue</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="loading">Loading...</string>
+    <!-- Widgets -->
+    <string name="widget_quick_spend_desc">Today\'s spending at a glance</string>
+    <string name="widget_summary_desc">Today, weekly, and monthly spending</string>
+    <string name="widget_budget_desc">Monthly budget progress</string>
+    <string name="widget_recent_desc">Your recent expenses</string>
+</resources>

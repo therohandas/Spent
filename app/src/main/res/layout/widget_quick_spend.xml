@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_quick_spend_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_vertical"
+    android:background="@drawable/widget_background">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Today"
+        android:textSize="13sp"
+        android:textColor="#B0FFFFFF"
+        android:letterSpacing="0.05" />
+
+    <TextView
+        android:id="@+id/quick_spend_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="₹0"
+        android:textSize="32sp"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:layout_marginTop="2dp" />
+
+    <TextView
+        android:id="@+id/quick_spend_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 expenses today"
+        android:textSize="12sp"
+        android:textColor="#80FFFFFF"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>
